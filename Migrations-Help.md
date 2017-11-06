@@ -1,4 +1,4 @@
-## Migration Example
+## Create Table Example
 
 ```ruby
 class PostsMigration < DynamodbModel::Migration
@@ -29,6 +29,31 @@ class PostsMigration < DynamodbModel::Migration
   end
 end
 ```
+
+## Update Table Example
+
+```ruby
+class UpdateCommentsMigration < DynamodbModel::Migration
+  def up
+    update_table :comments do |t|
+      t.gsi(:create) do |i|
+        i.partition_key "post_id:string"
+        i.sort_key "updated_at:string" # optional
+
+        i.provisioned_throughput(10)
+      end
+
+      t.gsi(:update, "update-me-index") do |i|
+        i.provisioned_throughput(10)
+      end
+
+      t.gsi(:delete, "delete-me-index")
+    end
+  end
+end
+```
+
+## Table Namespace
 
 Table name with be namespaced based on a `table_namespace`.  You can configure the namespace in
 `config/dynamodb.yml`:
