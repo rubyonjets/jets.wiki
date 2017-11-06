@@ -1,4 +1,4 @@
-Migration Example:
+## Migration Example
 
 ```ruby
 class PostsMigration < DynamodbModel::Migration
