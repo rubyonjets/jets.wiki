@@ -70,19 +70,6 @@ class UpdateCommentsMigration < DynamodbModel::Migration
         # i.key_schema({...})
         # also makes sure that the schema_keys are added to the attributes_definitions
 
-        # t.projected_attributes(:all) # default if not called
-        # t.projected_attributes(:keys_only) # other ways to call
-        # t.projected_attributes([:id, :body, :tags, :updated_at])
-        # translates to:
-        # Valid Values: ALL | KEYS_ONLY | INCLUDE
-        # t.projection(
-        #   projection_type: :all, # defaults to all
-        # )
-        # t.projection(
-        #   projection_type: :include, # defaults to all
-        #   non_key_attributes: [:id, :body, :tags, :updated_at], # defaults to all
-        # )
-
         i.provisioned_throughput(10)
       end
 
