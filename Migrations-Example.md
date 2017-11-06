@@ -1,32 +1,6 @@
-# Note: table name created will be namespaced based on
-# DynamodbModel::Migration.table_namespace.  This can be set in
-# config/dynamodb.yml
-#
-# development:
-#   table_namespace: "mynamespace"
-#
-# This results in:
-#   create_table "posts" => table name: "mynamespace-posts"
-#
-# When you're in a in Jets project you can set the namespace based on
-# Jets.config.table_namespace, which is based on the project name and
-# a short version of the environment.  Example:
-#
-# `config/dynamodb.yml`:
-# development:
-#   table_namespace: <%= Jets.config.table_namespace %>
-#
-# If your project_name is proj and environment is production:
-#   create_table "posts" => table name: "proj-prod-posts"
-#
-# If your project_name is proj and environment is staging:
-#   create_table "posts" => table name: "proj-stag-posts"
-#
-# If your project_name is proj and environment is development:
-#   create_table "posts" => table name: "proj-dev-posts"
-#
-# If the table_namespace is set to a blank string or nil, then a namespace
-# will not be prepended at all.
+Migration Example:
+
+```ruby
 class PostsMigration < DynamodbModel::Migration
   def up
     create_table :posts do |t|
@@ -54,3 +28,68 @@ class PostsMigration < DynamodbModel::Migration
     end
   end
 end
+```
+
+Table name with be namespaced based on a `table_namespace`.  This can be configured in
+`config/dynamodb.yml`:
+
+```yaml
+development:
+  table_namespace: "mynamespace"
+```
+
+This results in:
+
+```ruby
+create_table "posts" => table_name: "mynamespace-posts"
+```
+
+In Jets project you can set the namespace based on
+`Jets.config.table_namespace`, which is based on the project name and
+a short environment name.  Example:
+
+`config/dynamodb.yml`:
+
+```yaml
+development:
+  table_namespace: <%= Jets.config.table_namespace %>
+```
+
+If your project_name is proj and environment is production, then 
+
+```
+create_table "posts" => table_name: "proj-prod-posts"
+```
+
+If your project_name is proj and environment is staging:
+
+```
+create_table "posts" => table name: "proj-stag-posts"
+```
+
+If your project_name is proj and environment is development:
+
+```
+create_table "posts" => table name: "proj-dev-posts"
+```
+
+If the table_namespace is set to a blank string or nil, then a namespace
+will not be prepended at all.
+
+```yaml
+development:
+  table_namespace: nil
+```
+
+```
+create_table "posts" => table name: "posts"
+```
+
+You can also set the `table_namespace` and `table_name` in the model itself.
+
+```ruby
+class Post < DynamodbModel::Item
+  table_namespace nil
+  table_name "post_items"
+end
+```
