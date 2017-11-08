@@ -1,6 +1,6 @@
 ## TravelingRuby structure
 
-TravelingRuby provides excellent tutorials with step by step instructions on how to bundled up ruby and gems.  Summary of TravelingRuby bundled structure used.
+TravelingRuby provides excellent tutorials with step by step instructions on how to bundle up ruby and gems.  Summary of TravelingRuby bundled structure used.
 
 Say your app is a script called `hello.rb` and it lives in under a project folder called `demo`:
 
@@ -28,11 +28,11 @@ TravelingRuby has different folders because it supports different architectures:
 * hello-1.0.0-linux-x86_64
 * hello-1.0.0-osx
 
-Jets does not have to support for this, so we can use a simplier structure, that I think is less confusing.
+Jets does not have to support for multiple architectures, so we can use a simpler structure, that I think is less confusing.
 
 ## Jets bundled structure
 
-For some reason the TravelingRuby structure confuses me. Jets bundled structure is a little different.  Say you have a jets app called `demo`.
+For some reason, the TravelingRuby structure confuses me. Jets bundled structure is a little different.  Say you have a jets app called `demo`.
 
 * demo - jets code lives in here
 * demo/bin/jets_wrapper - wrapper bash script that calls bundled jets gem
@@ -41,7 +41,7 @@ For some reason the TravelingRuby structure confuses me. Jets bundled structure 
 
 ## Summary of Jets bundled structure vs TravelingRuby
 
-Imporant differences
+Important differences
 
 | Thing  | Jets  | TravelingRuby |
 |:------------- |:---------------|:-------------|
