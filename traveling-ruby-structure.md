@@ -12,10 +12,10 @@ TravelingRuby creates a versioned folder of your app called `hello-1.0.0-linux-x
 
 I'm going to refer to `hello-1.0.0-linux-x86_64` as `bundled-arch` to make the structure clear.  The copying creates this structure:
 
-* bundled-arch/hello - wrapper bash script that calls bundled hello.rb
-* bundled-arch/lib/app/hello.rb - here's where your hello.rb gets copied to
-* bundled-arch/lib - bundled ruby.  ruby path: `lib/ruby/bin/ruby`
-* bundled-arch/lib/vendor - bundled gems.
+* demo/bundled-arch/hello - wrapper bash script that calls bundled hello.rb
+* demo/bundled-arch/lib/app/hello.rb - here's where your hello.rb gets copied to
+* demo/bundled-arch/lib - bundled ruby.  ruby path: `lib/ruby/bin/ruby`
+* demo/bundled-arch/lib/vendor - bundled gems.
 
 Remember that bundled-arch is:
 
@@ -24,9 +24,9 @@ Remember that bundled-arch is:
 
 TravelingRuby has different folders because it supports different architectures:
 
-* hello-1.0.0-linux-x86
-* hello-1.0.0-linux-x86_64
-* hello-1.0.0-osx
+* demo/hello-1.0.0-linux-x86
+* demo/hello-1.0.0-linux-x86_64
+* demo/hello-1.0.0-osx
 
 Jets does not have to support for multiple architectures, so we can use a simpler structure, that I think is less confusing.
 
