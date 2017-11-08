@@ -51,15 +51,16 @@ Imporant differences
 | ruby path | demo/bundled/ruby/bin/ruby | demo/bundled-arch/lib/ruby/bin/ruby |
 | gems path | demo/bundled/gems/ruby/2.2.0/gems | demo/bundled-arch/lib/vendor/ruby/2.2.0/gems |
 
-Paths without the parent project folder or bundled-arch folder to make it more clear:
+Paths with parent project folder or bundled-arch folder in another row to make it clear. Also adding rbenv for comparision:
 
-| Thing  | Jets  | TravelingRuby |
-|:------------- |:---------------|:-------------|
-| gems install      | bundled/gems | lib/vendor |
-| ruby install      | bundled/ruby        | lib/ruby |
-| wrapper      | bin/jets_wrapper | hello |
-| ruby path | bundled/ruby/bin/ruby | lib/ruby/bin/ruby |
-| gems path | bundled/gems/ruby/2.2.0/gems | lib/vendor/ruby/2.2.0/gems |
+| Thing  | Jets  | TravelingRuby | rbenv |
+|:------------- |:---------------|:-------------|:-------------|
+| parent folder      | demo | demo/bundled-arch | ~/.rbenv/versions/2.2.2
+| gems install      | bundled/gems | lib/vendor | lib/ruby/gems
+| ruby install      | bundled/ruby        | lib/ruby | .
+| wrapper      | bin/jets_wrapper | hello | ~/.rbenv/shims/ruby
+| ruby path | bundled/ruby/bin/ruby | lib/ruby/bin/ruby | bin/ruby
+| gems path | bundled/gems/ruby/2.2.0/gems | lib/vendor/ruby/2.2.0/gems | lib/ruby/gems/2.2.0/gems
 
 ## Why Jets Uses the bundled folder
 
