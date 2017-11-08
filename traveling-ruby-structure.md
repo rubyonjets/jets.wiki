@@ -64,7 +64,7 @@ Paths with parent project folder or bundled-arch folder in another row to make i
 
 ## Why Jets Uses the bundled folder
 
-The TravelingRuby paths are shorter but it uses the `lib` directory up 😞  The `lib` folder contain the bundled ruby and gems.  This means you cannot put your app lib is `lib` without mixing it with the bundled ruby and gems.
+The TravelingRuby paths are shorter but it uses the `lib` directory up 😞  The `lib` folder contain the bundled ruby and gems.  This means you cannot put your app libs in `lib` without mixing it with the bundled ruby and gems.
 
 Also, when you're working on an app, you usually put your app dependencies in `lib` and ruby and gems are on system paths outside your project folder.  The point is you do not see the bundled ruby and gems, it is an "outside element".  This is why I think I prefer having the bundled ruby and gems in a `bundled` folder, where it is very cleared that it is an "outside component".
 
