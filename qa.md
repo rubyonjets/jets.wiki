@@ -4,8 +4,9 @@ Testing controller and jobs processing without node shim.
 
 ```
 jets process controller '{"we":"love","using":"Lambda"}' '{"test": "1"}' "handlers/controllers/posts.create"
+jets process controller '{"we":"love","using":"Lambda"}' '{"test": "1"}' "handlers/controllers/posts.index"
 
-jets process job '{"we":"love", "using":"Lambda"}' '{"test": "1"}' "handlers/jobs/sleep.perform"
+jets process job '{"we":"love", "using":"Lambda"}' '{"test": "1"}' "handlers/jobs/hard.dig"
 ```
 
 Testing the generated node shim handler and the controller processing.
@@ -22,6 +23,8 @@ Using lambda proxy Integration Request to connect to API Gateway changes the sim
 
 ```
 jets process controller '{"we":"love", "using":"Lambda"}' '{"test": "1"}' "handlers/controllers/posts.create"
+# tricky. should put this out to the user... somehow
+jets process controller '{"pathParameters":{"id":"tung"}}' '{}' handlers/controllers/posts.edit
 ```
 
 Testing the generated node shim handler and the controller processing.

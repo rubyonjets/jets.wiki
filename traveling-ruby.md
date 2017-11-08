@@ -28,8 +28,10 @@ mkdir hello-1.0.0-linux-x86_64/lib/ruby && tar -xzf packaging/traveling-ruby-201
 
 ## Launch Instance for Testing
 
+ami-4fffc834 # is the AMI with the Lambda Execution Environment
+http://docs.aws.amazon.com/lambda/latest/dg/current-supported-versions.html
 ```sh
-aws ec2 run-instances --image-id ami-8c1be5f6 --count 1 --instance-type t2.micro --key-name default --security-groups demo
+aws ec2 run-instances --image-id ami-4fffc834 --count 1 --instance-type t2.micro --key-name default --security-groups demo
 ```
 
 ## Tree Structure
