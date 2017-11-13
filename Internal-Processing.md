@@ -1,6 +1,6 @@
 ## Testing
 
-These are internal-ish testing/qa notes.
+These are internal-ish testing notes.
 
 Testing controller and jobs processing without node shim.
 
