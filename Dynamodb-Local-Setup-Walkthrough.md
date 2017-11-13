@@ -1,6 +1,6 @@
 # DynamoDB Local Setup Walkthrough
 
-There are several reasons to set up DynamoDB local.  Just like you might want to develop off a local MySQL install, you can develop off o local DynamoDB install. Fortunately, this process is quick easy thanks to others.
+There are several reasons to set up DynamoDB local.  Just like you might want to develop off a local MySQL install, you can develop off o local DynamoDB install. This process is quick easy thanks to others.
 
 ## Install
 
@@ -26,13 +26,22 @@ test:
   endpoint: http://localhost:8000 # uncomment, if you want to use a live AWS DynamoDB database
 ```
 
+You should test with dynamodb-local so you are not paying for DynamoDB.
+
 ## Create Tables
 
 ```sh
 jets dynamodb generate create_posts
-jets dynamodb generate path/to/migration/file
+jets dynamodb migrate path/to/migration/file
 # Example:
-jets dymamodb generate dynamodb/migrate/20171112171340-create_posts_migration.rb
+jets dymamodb migrate dynamodb/migrate/20171112171340-create_posts_migration.rb
+```
+
+For more help:
+
+```sh
+jets dynamodb generate help
+jets dynamodb migrate help
 ```
 
 ## A DynamoDB Web GUI
