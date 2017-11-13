@@ -58,7 +58,7 @@ You can now use [http://localhost:8001/](http://localhost:8001/) as a GUI to qui
 
 ### Slight Caveat You Might Run Into
 
-There is one you might run into with dynamodb-admin and dynamodb-local together. Dynamodb-local uses AWS_ACCESS_KEY_ID to namespace the local database that gets created.  Dynamodb-admin sets this to ['key'](https://github.com/aaronshaf/dynamodb-admin/blob/master/index.js#L32) by default.
+You might run into a slight issue using dynamodb-admin and dynamodb-local together. Dynamodb-local uses AWS_ACCESS_KEY_ID to namespace the local database that gets created.  Dynamodb-admin sets this to ['key'](https://github.com/aaronshaf/dynamodb-admin/blob/master/index.js#L32) by default.
 
 So if you do have your AWS_ACCESS_KEY_ID set and are using AWS_PROFILE like I'm doing, then the local dynamodb database won't match with dynamodb-admin and your other tools.  Found this out by poking around in `/usr/local/Caskroom/dynamodb-local/latest/`:
 
