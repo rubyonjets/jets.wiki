@@ -1,6 +1,6 @@
 # DynamoDB Local Setup Walkthrough
 
-There are several reasons to set up DynamoDB local.  Just like you might want to develop off a local MySQL install, you can develop off o local DynamoDB install. This process is quick easy thanks to others.
+There are several reasons to set up DynamoDB local.  Just like you might want to develop off a local MySQL install, you can develop off of a local DynamoDB install. This process is quick easy thanks to others.
 
 ## Install
 
