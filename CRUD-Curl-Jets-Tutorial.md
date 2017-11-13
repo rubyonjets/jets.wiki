@@ -2,7 +2,7 @@
 
 Here's a CRUD demo for Jets with curl.  Note, I'm using [jq](https://stedolan.github.io/jq/) to pretty print the json responses.
 
-posts#index
+### posts#index
 
 ```sh
 $ curl -s http://localhost:8888/posts | jq .
@@ -20,7 +20,7 @@ $ curl -s http://localhost:8888/posts | jq .
 }
 ```
 
-posts#new
+### posts#new
 
 ```sh
 $ curl -s http://localhost:8888/posts/new | jq .
@@ -29,7 +29,7 @@ $ curl -s http://localhost:8888/posts/new | jq .
 }
 ```
 
-posts#create
+### posts#create
 
 ```sh
 $ curl -s -X POST http://localhost:8888/posts -d '{
@@ -49,7 +49,7 @@ $ curl -s -X POST http://localhost:8888/posts -d '{
 }
 ```
 
-posts#show
+### posts#show
 
 ```sh
 $ curl -s http://localhost:8888/posts/myid | jq .
@@ -65,7 +65,7 @@ $ curl -s http://localhost:8888/posts/myid | jq .
 }
 ```
 
-post#edit
+### post#edit
 
 ```sh
 $ curl -s http://localhost:8888/posts/myid/edit | jq .
@@ -81,7 +81,7 @@ $ curl -s http://localhost:8888/posts/myid/edit | jq .
 }
 ```
 
-post#update
+### post#update
 
 ```sh
 $ curl -s -X PUT \
@@ -102,7 +102,7 @@ $ curl -s -X PUT \
 }
 ```
 
-post#delete
+### post#delete
 
 ```sh
 $ curl -s -X DELETE http://localhost:8888/posts/myid | jq .
