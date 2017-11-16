@@ -42,10 +42,10 @@ Note: `{"pathParameters":{"id":"tung"}}` vs `{"id":"tung"}`.
 `jets process` is an internal tool if you want to test the ruby command that the node-shim shells out to. The better and recommended command if you want to test your controllers with the CLI is the `jets call` command.  Here's a quick example:
 
 ```sh
-jets call posts-controller-index '{"id":"tung"}'
+jets call posts-controller-index '{"id":"tung"}' --local
 ```
 
-The `jets call` commands detects that it's a controller you are calling and will transform the payload to a Lambda Proxy Integration payload for you. For more examples and help:
+The `jets call` commands detect when you are calling controllers and will transform the payload to a Lambda Proxy Integration payload for you. For more examples and help:
 
 ```sh
 jets call help
