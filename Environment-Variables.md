@@ -20,9 +20,9 @@ Your app will have the environment variables `global_env_key1` and `global_env_k
 
 Jets detects and uses env files based on a `JETS_ENV` convention to make it easier to apply different `.env` files to environments.
 
-* If there's an `.env.production` or `.env.prod` file then it will use it *instead* of the `.env` file.  
-* If there's an `.env.staging` or `.env.stag` file then it will use it *instead* of the `.env` file.  
-* If there's an `.env.development` or `.env.dev` file then it will use it *instead* of the `.env` file.  
+* If `JETS_ENV=production` and there's an `.env.production` or `.env.prod` file then Jets will use that file *instead* of the `.env` file.  
+* If `JETS_ENV=staging` and there's an `.env.staging` or `.env.stag` file then Jets will use that file *instead* of the `.env` file.  
+* If `JETS_ENV` is not set and there's an `.env.development` or `.env.dev` file then Jets will use that file *instead* of the `.env` file.  
 
 The `.env` file is the fallback env file when the JETS_ENV specific environments do not exist.
 
