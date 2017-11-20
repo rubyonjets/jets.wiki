@@ -4,7 +4,7 @@ There are several easy ways to configure environment variables with Jets.
 
 ## Env Files Variables
 
-Environment variables can be set with `.env` files.  If there is an `.env` file at the root of your project. Jets will apply the env key value pair in the file to all of your Lambda functions.  Example:
+Environment variables can be set with `.env` files.  If there is an `.env` file at the root of your project. Jets will apply the env key value pairs in the file to all of your Lambda functions.  Example:
 
 `.env`:
 
