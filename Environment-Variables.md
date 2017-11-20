@@ -24,13 +24,7 @@ Jets detects and uses env files based on a `JETS_ENV` convention to make it easi
 * If `JETS_ENV=staging` and there's an `.env.staging` or `.env.stag` file then Jets will use that file *instead* of the `.env` file.  
 * If `JETS_ENV` is not set and there's an `.env.development` or `.env.dev` file then Jets will use that file *instead* of the `.env` file.  
 
-The `.env` file is the fallback env file when the JETS_ENV specific environments do not exist.
-
-The convention can be overridden and specified at the CLI with `--env-file`:
-
-```sh
-jets deploy --env-file=.env.custom
-```
+The `.env` file is the fallback env file when the `JETS_ENV` specific env files do not exist.
 
 ## Global Application Variables: config/application.rb
 
