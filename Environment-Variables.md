@@ -94,3 +94,15 @@ The precedence order from highest to lowest.
 2. Code Variables: class level. What the `class_environment` method sets.
 3. Global Application Variables.  What the `config/application.rb` sets.
 4. Env Files Variables.  What the `.env` file set.
+
+## Recommendation
+
+The general recomendation is to use the env files for simplicity.
+
+## Special JETS_ENV env variable
+
+The `JETS_ENV` variable will always be set on all lambda functions.  You do not need to worry about seting it.  It defaults to 'development'.  You can override it in the CLI. Example:
+
+```sh
+JETS_ENV=staging jets deploy
+```
