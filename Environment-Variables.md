@@ -18,7 +18,7 @@ Your app will have the environment variables `global_env_key1` and `global_env_k
 
 ### Env files conventions for specific JETS_ENV environments
 
-Jets detects and uses env files based on an `JETS_ENV` convention to make it easier to apply different `.env` files to different environments.
+Jets detects and uses env files based on a `JETS_ENV` convention to make it easier to apply different `.env` files to environments.
 
 * If there's an `.env.production` or `.env.prod` file then it will use it *instead* of the `.env` file.  
 * If there's an `.env.staging` or `.env.stag` file then it will use it *instead* of the `.env` file.  
@@ -26,7 +26,7 @@ Jets detects and uses env files based on an `JETS_ENV` convention to make it eas
 
 The `.env` file is the fallback env file when the JETS_ENV specific environments do not exist.
 
-The convention can be overriden at the CLI with `--env-file`:
+The convention can be overridden and specified at the CLI with `--env-file`:
 
 ```sh
 jets deploy --env-file=.env.custom
@@ -34,7 +34,7 @@ jets deploy --env-file=.env.custom
 
 ## Global Application Variables: config/application.rb
 
-Environment variables can be set in the `config/application.rb`.  This will set environment variables for all functions in your application.  
+Environment variables can be set in the `config/application.rb`.  This sets environment variables for all functions in your application.  
 
 `config/application.rb`
 
@@ -47,11 +47,11 @@ Application.configure do |config|
 end
 ```
 
-Your app will have the environment variables `global_app_key1` and `global_app_key2` set in every single one of their lambda functions. These settings can be overriden within each class as described in the next section.
+Your app will have the environment variables `global_app_key1` and `global_app_key2` set in every single one of their lambda functions. These settings can be overridden within each class as described in the next section.
 
 ## Code Variables
 
-Environment variables can be set in the app code with `class_environment`, `environment` or `properties`.  Here are examples with a recommended way to sett environment variables within the app code.
+Environment variables can be set in the app code with `class_environment`, `environment` or `properties`.  Examples:
 
 ```ruby
 class HardJob < ApplicationJob
