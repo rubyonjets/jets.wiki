@@ -20,9 +20,9 @@ Your app will have the environment variables `global_env_key1` and `global_env_k
 
 Jets detects and uses env files based on a `JETS_ENV` convention to make it easier to apply different `.env` files to environments.
 
-* If `JETS_ENV=production` and there's an `.env.production` or `.env.prod` file then Jets will use that file *instead* of the `.env` file.  
-* If `JETS_ENV=staging` and there's an `.env.staging` or `.env.stag` file then Jets will use that file *instead* of the `.env` file.  
-* If `JETS_ENV` is not set and there's an `.env.development` or `.env.dev` file then Jets will use that file *instead* of the `.env` file.  
+* If `JETS_ENV=production` and there's an `.env.production` file then Jets will use that file *instead* of the `.env` file.  
+* If `JETS_ENV=staging` and there's an `.env.staging` file then Jets will use that file *instead* of the `.env` file.  
+* If `JETS_ENV` is not set and there's an `.env.development` file then Jets will use that file *instead* of the `.env` file.  
 
 The `.env` file is the fallback env file when the `JETS_ENV` specific env files do not exist.  
 
@@ -33,7 +33,7 @@ Environment variables can be set in the `config/application.rb`.  This sets envi
 `config/application.rb`
 
 ```ruby
-Application.configure do |config|
+Jets.application.configure do
   config.environment(
     global_app_key1: "global_app_value1",
     global_app_key2: "global_app_value2"
