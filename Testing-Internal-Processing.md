@@ -5,10 +5,10 @@ These are internal-ish testing notes.
 Testing controller and jobs processing without node shim.
 
 ```
-jets process controller '{"event":"payload"}' '{"context":"data"}' "handlers/controllers/posts.create"
-jets process controller '{"event":"payload"}' '{"context":"data"}' "handlers/controllers/posts.index"
+jets process controller '{"event":"payload"}' '{"context":"data"}' "handlers/controllers/posts_controller.create"
+jets process controller '{"event":"payload"}' '{"context":"data"}' "handlers/controllers/posts_controller.index"
 
-jets process job '{"we":"love", "using":"Lambda"}' '{"context":"data"}' "handlers/jobs/hard.dig"
+jets process job '{"we":"love", "using":"Lambda"}' '{"context":"data"}' "handlers/jobs/hard_job.dig"
 ```
 
 Testing the generated node shim handler and the controller processing.
@@ -27,13 +27,13 @@ Jets automatically uses the Lambda Proxy Integration to connect to API Gateway. 
 You might be surprised if you are trying to pass parameters to your controller.  An example explains best:
 
 ```sh
-jets process controller '{"id":"tung"}' '{}' "handlers/controllers/posts.show"
+jets process controller '{"id":"tung"}' '{}' "handlers/controllers/posts_controller.show"
 ```
 
 Jets controllers you to wrap up the event payload in the Lambda Proxy Integration structure.  This is what you were probably intending:
 
 ```sh
-jets process controller '{"pathParameters":{"id":"tung"}}' '{}' handlers/controllers/posts.show
+jets process controller '{"pathParameters":{"id":"tung"}}' '{}' handlers/controllers/posts_controller.show
 ```
 
 Note: `{"pathParameters":{"id":"tung"}}` vs `{"id":"tung"}`.
