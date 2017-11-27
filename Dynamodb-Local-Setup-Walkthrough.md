@@ -31,17 +31,17 @@ You should test with dynamodb-local so you are not paying for DynamoDB.
 ## Create Tables
 
 ```sh
-jets dynamodb generate create_posts
-jets dynamodb migrate path/to/migration/file
+jets dynamodb:generate create_posts
+jets dynamodb:migrate path/to/migration/file
 # Example:
-jets dymamodb migrate dynamodb/migrate/20171112171340-create_posts_migration.rb
+jets dynamodb:migrate dynamodb/migrate/20171112171340-create_posts_migration.rb
 ```
 
 For more help:
 
 ```sh
-jets dynamodb generate help
-jets dynamodb migrate help
+jets dynamodb:generate help
+jets dynamodb:migrate help
 ```
 
 ## A DynamoDB Web GUI
