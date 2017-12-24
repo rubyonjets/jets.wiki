@@ -30,11 +30,11 @@ $ curl -s http://localhost:8888/toys | jq .
 ### toys#create
 
 ```sh
-$ curl -s -X POST http://localhost:8888/toys -d '{
->   "toy": {
->     "name": "train"
->   }
-> }' | jq '.'
+$ curl -s -X POST http://localhost:8888/toys -d '{ \
+  "toy": { \
+    "name": "train" \
+  } \
+}' | jq '.'
 {
   "id": 1,
   "name": "train",
@@ -59,12 +59,12 @@ $ curl -s http://localhost:8888/toys/1 | jq '.'
 
 ```sh
 $ curl -s -X PUT \
->   http://localhost:8888/toys/1 \
->   -d '{
->   "toy": {
->     "name": "train set"
->   }
-> }' | jq .
+  http://localhost:8888/toys/1 \
+  -d '{ \
+  "toy": { \
+    "name": "train set" \
+  } \
+}' | jq .
 {
   "id": 1,
   "name": "train set",
