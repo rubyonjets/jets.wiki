@@ -1,6 +1,6 @@
 # CRUD: Capybara Testing
 
-To spare from mundane work, some of the CRUD can be tested with selenium.  Here's the code ....
+To spare from mundane work, some of the CRUD can be tested with selenium.  Here's the code in a [gist](https://gist.githubusercontent.com/tongueroo/aab399b6d497c0aa57ba603626a213ca/raw/c727ad5d52220a1ab0fa0259247124a86326e275/posts_spec.rb).
 
 ## Usage
 
