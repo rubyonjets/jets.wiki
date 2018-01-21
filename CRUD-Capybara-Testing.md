@@ -31,3 +31,10 @@ APP_HOST=https://8s1wzivnz4.execute-api.us-east-1.amazonaws.com/dev bundle exec 
 ## Install
 
 Make sure you have an updated Firefox installation.  The capybara test uses the selenium driver and requires Firefox.
+
+## Testing Speed
+
+Capybara testing is pretty slow because it opens up a full browser.  It is notably slower when using a remote host by setting APP_HOST=xxx. Measured speeds:
+
+* APP_HOST not set: 5 seconds
+* APP_HOST set: 32 seconds
