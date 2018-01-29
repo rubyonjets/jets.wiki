@@ -5,7 +5,7 @@ These are internal-ish testing notes.
 Testing controller and jobs processing without node shim.
 
 ```
-jets process:controller ''{"pathParameters":{}}'' '{"context":"data"}' "handlers/controllers/posts_controller.index"
+jets process:controller '{"pathParameters":{}}' '{"context":"data"}' "handlers/controllers/posts_controller.index"
 
 jets process:job '{"we":"love", "using":"Lambda"}' '{"context":"data"}' "handlers/jobs/hard_job.dig"
 ```
