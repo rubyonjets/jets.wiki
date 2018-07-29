@@ -46,7 +46,7 @@ jets dynamodb:migrate help
 
 ## A DynamoDB Web GUI
 
-For MySQL, [Sequel Pro](https://www.sequelpro.com/) is super helpful.
+For MySQL, [Sequel Pro](https://www.sequelpro.com/) is super helpful: `brew cask install sequel-pro`
 
 For PostgreSQL, [Postico](https://eggerapps.at/postico/) is great: `brew cask install postico`
 
