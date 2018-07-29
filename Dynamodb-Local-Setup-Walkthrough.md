@@ -48,6 +48,8 @@ jets dynamodb:migrate help
 
 For MySQL, [Sequel Pro](https://www.sequelpro.com/) is super helpful.
 
+For PostgreSQL, [Postico](https://eggerapps.at/postico/) is great: `brew cask install postico`
+
 For DynamoDB the closest thing I could find is: [dynamodb-admin](https://github.com/aaronshaf/dynamodb-admin), thanks to [Aaron](https://github.com/aaronshaf). If anyone has client recommendations please let me know. To start the admin:
 
 ```sh
