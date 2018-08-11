@@ -33,7 +33,7 @@ $ curl -s http://localhost:8888/posts/new | jq .
 
 ```sh
 curl -X POST \
-  http://tung.stag.boltops.com:8888/posts \
+  http://localhost:8888/posts \
   -H 'Content-Type: application/json' \
   -d '{
   "post": {
