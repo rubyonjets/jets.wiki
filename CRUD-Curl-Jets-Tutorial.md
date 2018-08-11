@@ -32,11 +32,15 @@ $ curl -s http://localhost:8888/posts/new | jq .
 ### posts#create
 
 ```sh
-$ curl -s -X POST http://localhost:8888/posts -d '{
-  "id": "myid",
-  "title": "test title",
-  "desc": "test desc"
-}' | jq .
+curl -X POST \
+  http://tung.stag.boltops.com:8888/posts \
+  -H 'Content-Type: application/json' \
+  -d '{
+  "post": {
+    "title": "test title"
+  }
+}
+'
 {
   "action": "create",
   "post": {
