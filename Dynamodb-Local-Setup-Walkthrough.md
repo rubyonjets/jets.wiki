@@ -2,6 +2,10 @@
 
 There are several reasons to set up DynamoDB local.  Just like you might want to develop off a local MySQL install, you can develop off of a local DynamoDB install. This process is quick easy thanks to others.  It takes about 5 minutes.
 
+## Related Links
+
+* [Running rspec over dynomite model with local dynamodb instance results in MissingCredentialsError](https://community.rubyonjets.com/t/running-rspec-over-dynomite-model-with-local-dynamodb-instance-results-in-missingcredentialserror/31/3)
+
 ## Install
 
 On macosx, its dirt simple:
